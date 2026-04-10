@@ -1,1 +1,34 @@
-Welcome to the DDJD-Team-J wiki!
+## Premise (high concept): 
+A horror game centered around the protagonist trying to sleep. They must keep their eyes closed in order to get closer to falling asleep while occasionally stopping to prevent monsters who entered the room from attacking him.  
+
+## Player motivation: 
+**Close your eyes. Don’t peek. Just… fall asleep.** \
+In this immersive, familiar experience, you win not by acting, but by knowing when to let go. Each level challenges you to keep your eyes closed long enough to drift into sleep, resisting the growing urge to check, move, or react. What sounds simple quickly becomes a test of patience, focus, and self-control.
+As you progress, the world around you becomes more intrusive. Subtle sounds, shifting environments, and psychological distractions make it harder to stay still and surrender to rest. Every level pushes you further, asking one question: can you truly do nothing?
+A short, progressively challenging journey, where success isn’t about skill, but about your ability to disconnect. Hold out long enough, and you’ll reach the end
+
+## Unique Selling Proposition (USP): 
+The game simulates the feeling of trying to sleep after engaging with horror media, which increases the chance of the player transferring the fear felt in the game to real life when trying to sleep.
+
+## Target market: 
+Casual, 12-25 year old, horror game fans. 
+
+## Target rating: 
+12/Teen
+
+## Game Genre: 
+Horror, Mascot Horror
+
+## Target platform and HW requirements: 
+PC (low requirements)
+
+## Competitive analysis: 
+
+| Five Nights at Freddy's 1 | Five Nights at Freddy's 4 |Hello Neighbour | Poppy's Playtime | Baldi's basics|
+|----|---|---|---|---|
+|xx | xx|xx | xx| xx|
+|xx | xx|xx | xx| xx|
+## Goals: 
+To make the player afraid and have them relive the fear when they try to sleep. The game mechanics should mimic elements present in a bedroom such as a hanger that looks like a silhouette, mechanics around a clock's ticking sound, ambient noises similar to those that could be heard when it's quiet in a bedroom and even dream-like sounds which could confuse the player if is already sleeping or not.
+
+

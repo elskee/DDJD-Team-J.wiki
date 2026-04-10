@@ -27,7 +27,7 @@ PC (low requirements)
 | Game | What’s Similar to Our Proposal | Key Differences | USP Justification |
 |----|---|---|---|
 |Five Nights at Freddy's 1 | Tension through anticipation; player restraint matters; paranoia can lead to failure; Limited movement  |Requires constant monitoring and fast reactions; external threats drive fear| Our game removes all action, tension comes purely from resisting the urge to act|
-|Five Nights at Freddy's 4| Sensory-based tension; vulnerability; psychological fear|Demands hyper-awareness and quick responses to sound cues; similar setting |Instead of reacting to stimuli, players must ignore them entirely to succeed|
+|Five Nights at Freddy's 4| Sensory-based tension; vulnerability; psychological fear; similar setting |Demands hyper-awareness and quick responses to sound cues|Instead of reacting to stimuli, players must ignore them entirely to succeed|
 |Hello Neighbour | Built on curiosity vs. restraint; tension from the unknown|Exploration, movement, and puzzle-solving are core; trial-and-error gameplay |We eliminate exploration, curiosity exists only in the player’s mind, not the world|
 |Poppy's Playtime | Atmosphere-driven tension; gradual escalation|Heavy interaction (puzzles, tools, movement); progression through action | Our experience strips gameplay to a single passive mechanic: doing nothing| 
 |Baldi's basics | Psychological pressure; unconventional gameplay|Fast-paced, chaotic, requires movement and decision-making | We invert chaos into stillness. Pressure comes from maintaining calm, not escaping danger|
